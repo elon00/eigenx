@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms eigenx_reentrancy_blocked
+#print axioms eigenx_underpaid_rejected
+#print axioms eigenx_zero_owner_rejected
+#print axioms eigenx_mint_preserves_cap
+#print axioms eigenx_mint_conserves_supply_diff
+end LeanVerify
